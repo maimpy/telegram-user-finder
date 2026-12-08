@@ -1,0 +1,7 @@
+.env
+.venv/
+*.session
+*.session-journal
+found_existing_users.txt
+proxies.txt
+__pycache__/
